@@ -72,7 +72,7 @@ A powerful RAG (Retrieval-Augmented Generation) application built with Next.js t
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/Kanishk2004/rag_application.git
+   git clone https://github.com/adarshkumarshrivastav/rag_application.git
    cd rag_application
    ```
 
@@ -302,15 +302,8 @@ const systemPrompt = 'Your custom system prompt here...';
 
 ## �‍💻 Developer
 
-This project was developed by **Kanishk Chandna**, a passionate full-stack developer specializing in AI-powered applications and modern web technologies.
+This project was developed by **Adarsh Kumar Shrivastav**, a passionate AI/ML developer specializing in AI-powered applications and modern web technologies.
 
-### 📫 Connect with me:
-
-- **Portfolio**: [https://www.kanishk.codes](https://www.kanishk.codes)
-- **LinkedIn**: [https://www.linkedin.com/in/kanishk-chandna-9553931b0/](https://www.linkedin.com/in/kanishk-chandna-9553931b0/)
-- **Twitter**: [https://x.com/Kanishk_fr](https://x.com/Kanishk_fr)
-- **Email**: [kanishkchandna29@gmail.com](mailto:kanishkchandna29@gmail.com)
-- **Phone**: +91 9268815903
 
 ### 💼 About
 
